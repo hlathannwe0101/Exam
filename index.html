@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- Navbar -->
+      <div class="lg:max-w-5xl md:max-w-3xl sm:max-w-sm">
+        <nav
+          class="fixed top-0 left-64 right-0 flex justify-between items-center bg-gray-200 h-12 shadow-md"
+        >
+            <div class="flex gap-3 px-4">
+            <ul>
+                <li><a class="hover:text-yellow-600" href="">Home</a></li>
+            </ul>
+            </div>
+
+            <div class="flex gap-3 px-4">
+            <div class="flex items-center">
+              <div>
+                <svg
+                  class="fill-yellow-600"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#1f1f1f"
+                >
+                  <path
+                    d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z"
+                  />
+                </svg>
+              </div>
+             
+              <div>
+                <svg
+                  class="fill-yellow-600"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24px"
+                  viewBox="0 -960 960 960"
+                  width="24px"
+                  fill="#1f1f1f"
+                >
+                  <path
+                    d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h404q-4 20-4 40t4 40H160l320 200 146-91q14 13 30.5 22.5T691-572L480-440 160-640v400h640v-324q23-5 43-14t37-22v360q0 33-23.5 56.5T800-160H160Zm0-560v480-480Zm600 80q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35Z"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div>
+                <button class="border-gray-500 bg-gray-300 flex gap-3 items-center rounded-xl px-2 py-1 hover:bg-gray-400">
+                <a class="hover:text-white" href=""><i class="fa-solid fa-user"></i>Employer</a></button>
+            </div>
+            </div>
+        </nav>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="fixed top-0 left-0 bg-sky-700 w-64 h-screen">
+        <div class="bg-sky-700 w-64 p-4">
+          <img class="w-15 h-15 rounded-full" src="src/img/icon.png" alt="" />
+        </div>
+        <hr class="text-gray-500">
+        
+        <!-- Daahboard -->
+        <div class="px-2">
+        <ul class="flex flex-col pt-4 space-y-4 text-gray-300">
+            <li class="flex gap-2 text-yellow-500 font-bold">
+              <div>
+                <svg 
+                class="fill-yellow-500"
+                xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M600-160v-280h280v280H600ZM440-520v-280h440v280H440ZM80-160v-280h440v280H80Zm0-360v-280h280v280H80Zm440-80h280v-120H520v120ZM160-240h280v-120H160v120Zm520 0h120v-120H680v120ZM160-600h120v-120H160v120Zm360 0Zm-80 240Zm240 0ZM280-600Z"/></svg>
+                  
+              </div>
+              Dashboard
+            </li>
+
+            <li class="flex gap-2">
+              <div>
+                <svg class="fill-white" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-80 120-280v-400l360-200 360 200v400L480-80ZM364-590q23-24 53-37t63-13q33 0 63 13t53 37l120-67-236-131-236 131 120 67Zm76 396v-131q-54-14-87-57t-33-98q0-11 1-20.5t4-19.5l-125-70v263l240 133Zm40-206q33 0 56.5-23.5T560-480q0-33-23.5-56.5T480-560q-33 0-56.5 23.5T400-480q0 33 23.5 56.5T480-400Zm40 206 240-133v-263l-125 70q3 10 4 19.5t1 20.5q0 55-33 98t-87 57v131Z"/></svg>
+                  <path
+                    d="M480-80q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T120-440q0-75 28.5-140.5t77-114q48.5-48.5 114-77T480-800q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-440q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-80Zm0-360Zm112 168 56-56-128-128v-184h-80v216l152 152ZM224-866l56 56-170 170-56-56 170-170Zm512 0 170 170-56 56-170-170 56-56ZM480-160q117 0 198.5-81.5T760-440q0-117-81.5-198.5T480-720q-117 0-198.5 81.5T200-440q0 117 81.5 198.5T480-160Z"
+                  />
+                </svg>
+              </div>
+             Job Category
+            </li>
+
+           <li class="flex gap-2">
+              <div>
+                <svg
+                class="fill-white"
+                xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M320-280q17 0 28.5-11.5T360-320q0-17-11.5-28.5T320-360q-17 0-28.5 11.5T280-320q0 17 11.5 28.5T320-280Zm0-160q17 0 28.5-11.5T360-480q0-17-11.5-28.5T320-520q-17 0-28.5 11.5T280-480q0 17 11.5 28.5T320-440Zm0-160q17 0 28.5-11.5T360-640q0-17-11.5-28.5T320-680q-17 0-28.5 11.5T280-640q0 17 11.5 28.5T320-600Zm120 320h240v-80H440v80Zm0-160h240v-80H440v80Zm0-160h240v-80H440v80ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></svg>
+                  
+                
+              </div>
+             Job List
+            </li>
+
+            <li class="flex gap-2">
+              <div>
+                <svg class="fill-white" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m480-400-80-80 80-80 80 80-80 80Zm-85-235L295-735l185-185 185 185-100 100-85-85-85 85ZM225-295 40-480l185-185 100 100-85 85 85 85-100 100Zm510 0L635-395l85-85-85-85 100-100 185 185-185 185ZM480-40 295-225l100-100 85 85 85-85 100 100L480-40Z"/></svg>
+              </div>
+             Job Application
+            </li>
+
+            <li class="flex gap-2">
+              <div>
+                <svg class="fill-white" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm246-164q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0 360q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q53 0 100-15.5t86-44.5q-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160Zm0-360q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0-60Zm0 360Z"/></svg>
+              </div>
+             Profile
+            </li>
+
+            <li class="flex gap-2">
+              <div>
+               <svg
+               class="fill-white"
+                xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M440-280h80l12-60q12-5 22.5-10.5T576-364l58 18 40-68-46-40q2-14 2-26t-2-26l46-40-40-68-58 18q-11-8-21.5-13.5T532-620l-12-60h-80l-12 60q-12 5-22.5 10.5T384-596l-58-18-40 68 46 40q-2 14-2 26t2 26l-46 40 40 68 58-18q11 8 21.5 13.5T428-340l12 60Zm40-120q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></svg>
+              </div>
+              Setting
+            </li>
+        </ul>
+        </div>
+      </aside>
+
+      <!-- Hero Section -->
+       <section class="bg-gray-230 h-200 ml-64 mt-12 pt-20">
+            <!-- Dashboard Overview -->
+            <div class="bg-gray-300 flex justify-between px-4 py-5 rounded-2xl mx-4">
+            <div class="text-sky-500">
+                <h1 class="font-bold text-xl">Dashboard Overviwew</h1>
+                <p>Welcome back,Employer Here's what's happening with your jobs.</p>
+            </div>
+            <div class="flex bg-yellow-600 rounded-xl px-4 items-center hover:bg-amber-600">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M440-440H200v-80h240v-240h80v240h240v80H520v240h-80v-240Z"/></svg>
+                <div>
+                    <button class="text-center hover:text-white">Create New job</button>
+                </div>
+            </div>
+            </div>
+        
+            <!-- Statistics Overview -->
+            <section class="mt-10 mx-4">
+            <div class="space-y-3">
+                <h1 class="font-bold text-sky-500 text-xl">Statistics Overview</h1>
+            
+            <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="border border-gray-300 bg-gray-100 flex justify-between rounded-xl py-8 px-4">
+                   
+                        <div>
+                            <p class="font-bold text-xl">Total Job</p>
+                            <p class="font-bold">14</p>
+                        </div>
+                        <div>
+                            <svg class="border-2 border-amber-400" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-400ZM80-160v-400q0-33 23.5-56.5T160-640h120v-80q0-33 23.5-56.5T360-800h240q33 0 56.5 23.5T680-720v80h120q33 0 56.5 23.5T880-560v400H80Zm240-200v40h-80v-40h-80v120h640v-120h-80v40h-80v-40H320ZM160-560v120h80v-40h80v40h320v-40h80v40h80v-120H160Zm200-80h240v-80H360v80Z"/></svg>
+                        </div>
+                    
+                </div>
+
+                <div class="border border-gray-300 bg-gray-100 flex justify-between rounded-xl py-8 px-4">
+                   
+                        <div>
+                            <p class="font-bold text-xl">Application</p>
+                            <p class="font-bold">3</p>
+                        </div>
+                        <div>
+                            <svg class="border-2 border-amber-400" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M280-200h400q-4-49-30-90t-68-65l38-68q2-4 1-9t-6-7q-4-2-8.5-1t-6.5 5l-39 70q-20-8-40-12.5t-41-4.5q-21 0-41 4.5T399-365l-39-70q-2-5-6.5-5t-9.5 2l-4 15 38 68q-42 24-68 65t-30 90Zm110-60q-8 0-14-6t-6-14q0-8 6-14t14-6q8 0 14 6t6 14q0 8-6 14t-14 6Zm180 0q-8 0-14-6t-6-14q0-8 6-14t14-6q8 0 14 6t6 14q0 8-6 14t-14 6ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520ZM240-800v200-200 640-640Z"/></svg>
+                        </div>
+                    
+                </div>
+
+                <div class="border border-gray-300 bg-gray-100 flex justify-between rounded-xl py-8 px-4">
+                   
+                        <div>
+                            <p class="font-bold text-xl">Active Job</p>
+                            <p class="font-bold">10</p>
+                        </div>
+                        <div>
+                           <svg class="border-2 border-amber-400" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M360-840v-80h240v80H360Zm80 440h80v-240h-80v240Zm40 320q-74 0-139.5-28.5T226-186q-49-49-77.5-114.5T120-440q0-74 28.5-139.5T226-694q49-49 114.5-77.5T480-800q62 0 119 20t107 58l56-56 56 56-56 56q38 50 58 107t20 119q0 74-28.5 139.5T734-186q-49 49-114.5 77.5T480-80Zm0-80q116 0 198-82t82-198q0-116-82-198t-198-82q-116 0-198 82t-82 198q0 116 82 198t198 82Zm0-280Z"/></svg>
+                        </div>
+                </div>
+
+                <div class="border border-gray-300 bg-gray-100 flex justify-between rounded-xl py-8 px-4">
+                   
+                        <div>
+                            <p class="font-bold text-xl">Experied Jobs</p>
+                            <p class="font-bold">14</p>
+                        </div>
+                        <div>
+                            <svg class="border-2 border-amber-400" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M440-520h80v-200h-80v200Zm40 160q17 0 28.5-11.5T520-400q0-17-11.5-28.5T480-440q-17 0-28.5 11.5T440-400q0 17 11.5 28.5T480-360Zm0 174q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>
+                        </div>
+                    
+                </div>
+            </div>
+            </div>
+            </section>
+
+            <!-- Notifications & Recent Activity -->
+            <section class="mt-10 mx-4">
+            <div class="grid sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-5">
+            <!-- Notifications -->
+           <div class="space-y-3">
+                <h1 class="text-sky-500 font-bold text-xl">Notifications</h1>
+                <div class="border border-gray-200 bg-white rounded-xl px-4 py-4">
+                    <div class="space-y-5">
+                        <div class="bg-yellow-50 flex justify-between py-5 px-4 rounded-xl">
+                            <div>
+                        <h1>New application submitted for 'reter'.</h1>
+                        <p>12/31/2025,9:30 18 AM</p>
+                            </div>
+                            <div>
+                            <ul>
+                                <li class="text-red-600"><a href="">Delete</a></li>
+                            </ul>
+                            </div>
+                        </div>
+                
+                        <div class="bg-yellow-50 flex justify-between py-5 px-4 rounded-xl">
+                            <div>
+                    <h1>New application submitted for 'reter'.</h1>
+                    <p>12/31/2025,9:30 18 AM</p>
+                            </div>
+                            <div>
+                            <ul>
+                                <li class="text-red-600"><a href="">Delete</a></li>
+                            </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="text-sky-600 underline" href="">View all Notifications</a>
+                </div>
+           </div>
+            
+            <!-- Recent Activity -->
+            <div class="space-y-3">
+                <h1 class="text-sky-500 font-bold text-xl">Recent Activity</h1>
+                <div class="bg-gray-100 py-5 px-4 rounded-xl">
+                    <h1 class="text-xl">New Job availabel</h1>
+                    <a class="text-sky-600 underline" href="">View All Activity</a>
+                </div>
+            </div>
+            
+            </div>
+            </section>
+        
+       </section>
+     
+
+</body>
+</html>
